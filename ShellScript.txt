@@ -1,0 +1,43 @@
+export:
+--------
+bash>help export
+->export [ List all the Env var]
+->export -p [ List all the Env var]
+
+Env Var:
+--------
+
+->printenv
+->env
+
+->printenv HOME
+->echo $HOME
+->echo $USER
+
+Local Vars: accesible only on the same terminal
+-----------
+varname="Val"
+
+->unset varname
+->env | grep team  :output - blank
+
+export varname="value"
+->env [ You can check in env ]
+->env | grep team  :output- team=Thor
+
+
+Global Vars: across the terminal
+--------------------------------
+root@Developer-AD:/home/abhishek# ls -lt ~/.profile
+-rw-r--r-- 1 root root 161 Jul  9  2019 /root/.profile
+
+Note: If you change the bash profile it will 
+change for the current profile only.
+
+
+source
+-------
+-> Set env variable
+
+Set env var for all the user:
+-----------------------------
